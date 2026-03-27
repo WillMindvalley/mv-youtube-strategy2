@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mindvalley YouTube Master Strategy 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --card: rgba(255,255,255,0.02);
+    --card-hover: rgba(255,255,255,0.04);
+    --border: rgba(255,255,255,0.06);
+    --border-subtle: rgba(255,255,255,0.04);
+    --text-primary: #e4e4e7;
+    --text-secondary: #a1a1aa;
+    --text-muted: #71717a;
+    --text-dim: #52525b;
+    --mv-purple: #6C2BD9;
+    --mv-purple-glow: rgba(108,43,217,0.15);
+    --mv-purple-border: rgba(108,43,217,0.3);
+    --yt-red: #FF0000;
+    --yt-red-soft: rgba(255,0,0,0.12);
+    --yt-red-border: rgba(255,0,0,0.25);
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --info: #6366f1;
+    --serif: 'Instrument Serif', serif;
+    --sans: 'DM Sans', -apple-system, sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: clamp(24px, 5vw, 60px) clamp(16px, 3vw, 40px);
+  }
+
+  /* HEADER */
+  .header {
+    margin-bottom: 64px;
+    opacity: 0;
+    animation: fadeUp 0.8s cubic-bezier(0.4,0,0.2,1) forwards;
+  }
+
+  .header-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .pulse-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--success);
+    animation: pulse 2s ease infinite;
+  }
+
+  .badge-text {
+    font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--text-muted); font-weight: 600;
+  }
+
+  .header h1 {
+    font-family: var(--serif);
+    font-size: clamp(36px, 6vw, 56px);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+  }
+
+  .header h1 .accent { color: var(--yt-red); }
+
+  .header-subtitle {
+    font-size: 15px; color: var(--text-muted);
+    max-width: 600px; margin-bottom: 24px;
+  }
+
+  .header-meta {
+    display: flex; gap: 24px; flex-wrap: wrap;
+    font-size: 11px; color: var(--text-dim);
+    text-transform: uppercase; letter-spacing: 1px;
+  }
+
+  /* NAV */
+  .nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(10,10,15,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    margin: 0 calc(-1 * clamp(16px, 3vw, 40px));
+    padding: 12px clamp(16px, 3vw, 40px);
+    margin-bottom: 48px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.2s cubic-bezier(0.4,0,0.2,1) forwards;
+  }
+
+  .nav-inner {
+    display: flex; gap: 4px; overflow-x: auto;
+    scrollbar-width: none; max-width: 920px; margin: 0 auto;
+  }
+  .nav-inner::-webkit-scrollbar { display: none; }
+
+  .nav-link {
+    padding: 6px 14px; border-radius: 6px; font-size: 12px;
+    font-weight: 500; color: var(--text-muted); cursor: pointer;
+    white-space: nowrap; text-decoration: none; transition: all 0.2s;
+    border: 1px solid transparent;
+  }
+  .nav-link:hover { color: var(--text-secondary); background: rgba(255,255,255,0.04); }
+  .nav-link.active { color: #fafafa; background: rgba(255,255,255,0.08); border-color: var(--border); }
+
+  /* SECTIONS */
+  .section {
+    margin-bottom: 72px;
+    opacity: 0;
+    animation: fadeUp 0.6s cubic-bezier(0.4,0,0.2,1) forwards;
+  }
+
+  .section-number {
+    font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--mv-purple); font-weight: 600; margin-bottom: 8px;
+  }
+
+  .section h2 {
+    font-family: var(--serif);
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 400; letter-spacing: -0.02em;
+    line-height: 1.2; margin-bottom: 24px;
+  }
+
+  .section h3 {
+    font-family: var(--sans);
+    font-size: 18px; font-weight: 600;
+    color: var(--text-primary);
+    margin: 32px 0 12px;
+    padding-left: 14px;
+    border-left: 3px solid var(--mv-purple);
+  }
+
+  .section h4 {
+    font-size: 15px; font-weight: 600;
+    color: var(--text-secondary);
+    margin: 20px 0 8px;
+  }
+
+  .section p {
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+    max-width: 760px;
+  }
+
+  /* CORE PRINCIPLES */
+  .principles-grid {
+    display: grid; grid-template-columns: 1fr; gap: 16px;
+    margin: 32px 0;
+  }
+
+  .principle-card {
+    padding: 24px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+  }
+  .principle-card:hover {
+    border-color: var(--mv-purple-border);
+    background: var(--mv-purple-glow);
+  }
+
+  .principle-number {
+    font-family: var(--serif);
+    font-size: 48px; color: rgba(108,43,217,0.15);
+    position: absolute; top: 12px; right: 20px;
+    line-height: 1;
+  }
+
+  .principle-title {
+    font-family: var(--serif);
+    font-size: 22px; font-weight: 400;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+  }
+
+  .principle-body {
+    font-size: 14px; color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  .principle-body strong { color: var(--text-primary); font-weight: 600; }
+
+  /* STAT CALLOUTS */
+  .stat-callout {
+    display: flex; align-items: baseline; gap: 12px;
+    padding: 16px 20px;
+    background: var(--card);
+    border-left: 3px solid var(--yt-red);
+    border-radius: 0 8px 8px 0;
+    margin: 20px 0;
+  }
+
+  .stat-number {
+    font-family: var(--serif);
+    font-size: 28px; color: var(--yt-red);
+    white-space: nowrap; line-height: 1;
+  }
+
+  .stat-context {
+    font-size: 14px; color: var(--text-secondary);
+  }
+
+  .stat-source {
+    font-size: 11px; color: var(--text-dim);
+    margin-top: 4px; font-style: italic;
+  }
+
+  /* DATA CARDS */
+  .data-card {
+    padding: 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin: 16px 0;
+  }
+
+  .data-card-header {
+    font-size: 13px; font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+  }
+
+  /* TABLES */
+  table {
+    width: 100%; border-collapse: collapse;
+    margin: 20px 0; font-size: 13px;
+  }
+
+  thead th {
+    text-align: left; padding: 10px 14px;
+    background: rgba(108,43,217,0.08);
+    color: var(--text-primary);
+    font-weight: 600; font-size: 11px;
+    text-transform: uppercase; letter-spacing: 1px;
+    border-bottom: 1px solid var(--mv-purple-border);
+  }
+
+  tbody td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border-subtle);
+    color: var(--text-secondary);
+    vertical-align: top;
+  }
+
+  tbody tr:hover td { background: rgba(255,255,255,0.02); }
+  tbody td strong { color: var(--text-primary); font-weight: 600; }
+
+  /* SIGNAL HIERARCHY */
+  .signal-bar {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 16px;
+    background: var(--card);
+    border: 1px solid var(--border-subtle);
+    border-radius: 8px;
+    margin: 8px 0;
+    transition: all 0.2s;
+  }
+  .signal-bar:hover { border-color: var(--border); }
+
+  .signal-rank {
+    font-family: var(--serif);
+    font-size: 22px; color: var(--mv-purple);
+    min-width: 28px;
+  }
+
+  .signal-name {
+    font-weight: 600; color: var(--text-primary); font-size: 14px;
+  }
+
+  .signal-desc {
+    font-size: 13px; color: var(--text-muted); margin-top: 2px;
+  }
+
+  /* PHASE TIMELINE */
+  .phase-block {
+    padding: 24px;
+    border-left: 2px solid var(--mv-purple);
+    margin-left: 12px;
+    margin-bottom: 32px;
+    position: relative;
+  }
+
+  .phase-block::before {
+    content: '';
+    position: absolute; left: -7px; top: 28px;
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--mv-purple);
+    border: 2px solid var(--bg);
+  }
+
+  .phase-label {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--mv-purple); margin-bottom: 4px;
+  }
+
+  .phase-title {
+    font-family: var(--serif);
+    font-size: 24px; margin-bottom: 12px;
+  }
+
+  .phase-items { list-style: none; padding: 0; }
+  .phase-items li {
+    padding: 6px 0; color: var(--text-secondary); font-size: 14px;
+    padding-left: 18px; position: relative;
+  }
+  .phase-items li::before {
+    content: ''; position: absolute; left: 0; top: 14px;
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--text-dim);
+  }
+
+  /* MV APPLICATION BOXES */
+  .mv-application {
+    padding: 20px;
+    background: var(--mv-purple-glow);
+    border: 1px solid var(--mv-purple-border);
+    border-radius: 10px;
+    margin: 24px 0;
+  }
+
+  .mv-application-label {
+    font-size: 10px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--mv-purple); margin-bottom: 8px;
+    display: flex; align-items: center; gap: 6px;
+  }
+
+  .mv-application p {
+    font-size: 14px; color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+  .mv-application p:last-child { margin-bottom: 0; }
+
+  /* REFERENCE TAGS */
+  .ref-tag {
+    display: inline-block;
+    font-size: 10px; color: var(--text-dim);
+    background: rgba(255,255,255,0.03);
+    border: 1px solid var(--border-subtle);
+    padding: 2px 8px; border-radius: 4px;
+    margin-left: 4px; font-style: italic;
+  }
+
+  /* DIVIDER */
+  .divider {
+    border: none; border-top: 1px solid var(--border);
+    margin: 48px 0;
+  }
+
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    font-size: 10px;
+    color: #27272a;
+    padding-top: 32px;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  /* LIST */
+  ul.clean-list {
+    list-style: none; padding: 0; margin: 12px 0;
+  }
+  ul.clean-list li {
+    padding: 6px 0 6px 18px; position: relative;
+    color: var(--text-secondary); font-size: 14px;
+  }
+  ul.clean-list li::before {
+    content: ''; position: absolute; left: 0; top: 14px;
+    width: 5px; height: 5px; border-radius: 50%;
+    background: var(--text-dim);
+  }
+  ul.clean-list li strong { color: var(--text-primary); }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+
+  /* RESPONSIVE */
+  @media (min-width: 640px) {
+    .principles-grid { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="header-badge">
+      <div class="pulse-dot"></div>
+      <span class="badge-text">Master Strategy Document</span>
+    </div>
+    <h1>Mindvalley <span class="accent">YouTube</span> Strategy 2026</h1>
+    <p class="header-subtitle">Viewer-first architecture for building a YouTube channel that compounds. Every decision flows from how viewers behave and how the algorithm responds to that behaviour.</p>
+    <div class="header-meta">
+      <span>Prepared: March 2026</span>
+      <span>Channels: Mindvalley &middot; Mindvalley Talks</span>
+      <span>Status: Strategic Foundation</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#principles" class="nav-link active">Core Principles</a>
+      <a href="#algorithm" class="nav-link">Algorithm</a>
+      <a href="#viewer" class="nav-link">Viewer Psychology</a>
+      <a href="#architecture" class="nav-link">Content Architecture</a>
+      <a href="#packaging" class="nav-link">Packaging</a>
+      <a href="#ctv" class="nav-link">Connected TV</a>
+      <a href="#creators" class="nav-link">Creator Partnerships</a>
+      <a href="#measurement" class="nav-link">Measurement</a>
+      <a href="#paid" class="nav-link">Paid Media</a>
+      <a href="#commerce" class="nav-link">Commerce</a>
+      <a href="#roadmap" class="nav-link">Roadmap</a>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- CORE PRINCIPLES -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="principles" style="animation-delay: 0.3s">
+    <div class="section-number">Foundation</div>
+    <h2>The Five Core Principles</h2>
+    <p>These principles are non-negotiable. Every content decision, every thumbnail, every publishing cadence choice, every metric we track should be stress-tested against these five truths. If a tactic conflicts with a principle, the principle wins.</p>
+
+    <div class="principles-grid">
+
+      <div class="principle-card">
+        <div class="principle-number">01</div>
+        <div class="principle-title">The Viewer Is the Algorithm</div>
+        <div class="principle-body">YouTube's recommendation system exists to serve viewers, not creators. It processes <strong>80+ billion signals daily</strong> to answer one question: <em>"Will this specific viewer enjoy this specific video right now?"</em> When we optimise for viewer satisfaction, we are optimising for the algorithm. They are the same thing. Every time we ask "what does the algorithm want?" we should replace it with "what does the viewer want?"
+          <div class="stat-source">Source: YouTube Creator Liaison, Algorithm Deep Dive 2026; Think with Google</div>
+        </div>
+      </div>
+
+      <div class="principle-card">
+        <div class="principle-number">02</div>
+        <div class="principle-title">Satisfaction Over Watch Time</div>
+        <div class="principle-body">YouTube shifted from a watch-time-first to a <strong>satisfaction-first</strong> ranking model. Satisfaction surveys and post-watch behaviour now outweigh raw minutes watched. A 6-minute video that leaves viewers fulfilled and returning beats a 20-minute video they abandon at minute 4. For Mindvalley, this means: <strong>deliver transformational value efficiently</strong>. Don't pad content. Every minute must earn the next minute.
+          <div class="stat-source">Source: YouTube Algorithm Updates 2026 &mdash; OutlierKit; SocialBee Algorithm Analysis</div>
+        </div>
+      </div>
+
+      <div class="principle-card">
+        <div class="principle-number">03</div>
+        <div class="principle-title">Packaging Is Half the Product</div>
+        <div class="principle-body">The greatest video in the world gets zero views if nobody clicks. <strong>Quality CTR</strong> &mdash; clicks that lead to sustained watching &mdash; is now the gatekeeper signal. High CTR with low 30-second retention is actively punished. The thumbnail and title must be compelling AND honest. For Mindvalley: stop designing thumbnails as brand assets. Design them as <strong>click triggers that compete with creator content</strong> in the feed.
+          <div class="stat-source">Source: YouTube CTR Benchmarks 2026 &mdash; Humble&Brag; vidIQ Analytics</div>
+        </div>
+      </div>
+
+      <div class="principle-card">
+        <div class="principle-number">04</div>
+        <div class="principle-title">Consistency Builds Algorithmic Trust</div>
+        <div class="principle-body">YouTube's algorithm needs data to understand who your content is for. That data comes from <strong>regular publishing</strong>. A brand that posts 12 well-packaged videos over 3 months outperforms 4 high-budget videos in one week. The algorithm rewards channels that demonstrate a pattern of viewer satisfaction over time. For Mindvalley: commit to a sustainable cadence and never break it. <strong>Predictability is a growth lever.</strong>
+          <div class="stat-source">Source: Think with Google &mdash; YouTube Formula 2026; Sprout Social YouTube Guide</div>
+        </div>
+      </div>
+
+      <div class="principle-card" style="grid-column: 1 / -1;">
+        <div class="principle-number">05</div>
+        <div class="principle-title">Build an Ecosystem, Not a Channel</div>
+        <div class="principle-body">YouTube in 2026 has five distinct surfaces &mdash; Home, Search, Suggested, Shorts, and Connected TV &mdash; each with different algorithms, different viewer mindsets, and different content requirements. A strategy that only addresses one surface is leaving 80% of the opportunity on the table. Shorts drive discovery (<strong>200B+ daily views</strong>), long-form builds trust and monetisation, CTV builds brand authority (<strong>95%+ completion rates</strong>), and Search compounds over time (<strong>40% of a video's lifetime views come after the first month</strong>). Mindvalley needs a presence across all five, with content designed for each.
+          <div class="stat-source">Source: YouTube Official Blog; StreamTV Insider CTV Report; eMarketer 2026</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- HOW THE ALGORITHM WORKS -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="algorithm" style="animation-delay: 0.1s">
+    <div class="section-number">Section 01</div>
+    <h2>How the Algorithm Actually Works</h2>
+    <p>The algorithm is not one system. It is five distinct recommendation engines, each with different ranking logic. Brands that treat "the algorithm" as a monolith make flawed decisions because of it.</p>
+
+    <h3>The Five Surfaces</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Surface</th>
+          <th>What It Optimises For</th>
+          <th>Primary Signals</th>
+          <th>MV Implication</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Home Feed</strong></td>
+          <td>Predicted satisfaction for THIS viewer right NOW</td>
+          <td>Recent watch history, topic affinity, channel relationship, early performance signals from seed audience</td>
+          <td>Thumbnails must beat creator content in the feed. Brand templates fail here.</td>
+        </tr>
+        <tr>
+          <td><strong>Search</strong></td>
+          <td>Intent resolution &mdash; answer the question</td>
+          <td>Query relevance (title + description + transcript), historical engagement on query, semantic matching via AI</td>
+          <td>Evergreen content pillars. MV's Quest topics map perfectly to high-volume search queries in personal growth.</td>
+        </tr>
+        <tr>
+          <td><strong>Suggested</strong></td>
+          <td>Session expansion &mdash; keep the viewer watching</td>
+          <td>What viewers of THIS video typically watch next, current session topic thread, co-watch patterns</td>
+          <td>Build content clusters so MV videos suggest each other. Internal linking via playlists and end screens.</td>
+        </tr>
+        <tr>
+          <td><strong>Shorts Feed</strong></td>
+          <td>Swipe-through survival in a 2-phase model: Explore &rarr; Exploit</td>
+          <td>Swipe-through rate (first 1&ndash;2 seconds), completion rate, engagement. Fully decoupled from long-form since late 2025.</td>
+          <td>Shorts need native creation &mdash; not clipped long-form. Must hook in frame 1. Separate subscriber base.</td>
+        </tr>
+        <tr>
+          <td><strong>Connected TV</strong></td>
+          <td>Lean-back, long-session viewing on big screens</td>
+          <td>Completion rate (95%+), session depth, production quality signals, episodic content preference</td>
+          <td>High-production Vishen keynotes and documentary content are perfectly positioned for CTV.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="ref-tag">Source: YouTube Help &mdash; Recommendation System; SocialBee Algorithm 2026; Medium &mdash; How YouTube Suggested Works 2026</div>
+
+    <h3>The Signal Hierarchy (Ranked by Weight)</h3>
+    <p>YouTube has shifted what matters. This is the current ranking of signals, based on platform documentation and creator liaison communications:</p>
+
+    <div class="signal-bar">
+      <div class="signal-rank">1</div>
+      <div>
+        <div class="signal-name">Quality CTR</div>
+        <div class="signal-desc">Clicks that lead to sustained watching (not bounces). High CTR + low 30s retention = penalty. <span class="ref-tag">Humble&Brag CTR Benchmarks 2026</span></div>
+      </div>
+    </div>
+
+    <div class="signal-bar">
+      <div class="signal-rank">2</div>
+      <div>
+        <div class="signal-name">Viewer Satisfaction Surveys</div>
+        <div class="signal-desc">Post-watch "Was this worth your time?" responses. Millions collected daily. Now outweigh raw watch time. <span class="ref-tag">OutlierKit Algorithm Updates 2026</span></div>
+      </div>
+    </div>
+
+    <div class="signal-bar">
+      <div class="signal-rank">3</div>
+      <div>
+        <div class="signal-name">Session Contribution</div>
+        <div class="signal-desc">Does the viewer keep watching YouTube after your video? Videos that end sessions are penalised. <span class="ref-tag">YouTube Creator Academy</span></div>
+      </div>
+    </div>
+
+    <div class="signal-bar">
+      <div class="signal-rank">4</div>
+      <div>
+        <div class="signal-name">Retention Curve Shape</div>
+        <div class="signal-desc">The shape matters more than the average. A flat 60% beats a 65% average with a cliff at 30 seconds. <span class="ref-tag">SocialRails Retention Analysis 2026</span></div>
+      </div>
+    </div>
+
+    <div class="signal-bar">
+      <div class="signal-rank">5</div>
+      <div>
+        <div class="signal-name">Engagement Quality</div>
+        <div class="signal-desc">Shares > reply-generating comments > likes > basic comments. Weighted by depth of interaction. <span class="ref-tag">vidIQ Analytics Deep Dive</span></div>
+      </div>
+    </div>
+
+    <div class="signal-bar">
+      <div class="signal-rank">6</div>
+      <div>
+        <div class="signal-name">7-Day Return Rate</div>
+        <div class="signal-desc">Does the viewer come back to this channel within a week? The loyalty signal. Tells YouTube you're building a genuine audience. <span class="ref-tag">YouTube Analytics &mdash; Audience Tab</span></div>
+      </div>
+    </div>
+
+    <div class="mv-application">
+      <div class="mv-application-label">&#9670; Mindvalley Application</div>
+      <p><strong>This signal hierarchy reshapes our priorities.</strong> We should stop measuring success by views and start measuring by Quality CTR, retention curve shape, and 7-day return rate. A Vishen video with 200K views but a flat 65% retention curve and strong return rate is more valuable to the channel than a viral clip with 2M views that viewers bounce from after 20 seconds.</p>
+      <p>Our content pillars (AI & Future, Peak Performance, Longevity, Spirituality, Relationships, Education Disruption) give us a natural advantage in <strong>session contribution</strong> &mdash; viewers interested in personal growth tend to watch multiple videos in a session. We should actively design for this with playlist architecture and end-screen strategy.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- VIEWER PSYCHOLOGY -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="viewer" style="animation-delay: 0.1s">
+    <div class="section-number">Section 02</div>
+    <h2>Viewer Psychology &amp; Behaviour</h2>
+    <p>YouTube sessions average 14&ndash;15 minutes on mobile and significantly longer on CTV. People come to YouTube <em>prepared</em> to pay attention. They've made a conscious decision to watch. The challenge isn't capturing attention from zero &mdash; it's not losing the attention they already gave you.</p>
+
+    <h3>The Three Viewer Mindsets</h3>
+
+    <div class="data-card" style="margin-top: 20px">
+      <div class="data-card-header">Lean-Forward &mdash; Search / Intent</div>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 8px"><em>"I need to solve a problem or learn something specific."</em></p>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 8px">This viewer is searching. They want efficiency, clarity, and a direct answer. They judge your video in the <strong style="color: var(--text-primary)">first 15 seconds</strong>: did you demonstrate you understand their problem? If you start with a 30-second brand intro, they're gone.</p>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 0"><strong style="color: var(--text-primary)">Subscriber conversion: 1&ndash;3% per view</strong> &mdash; the highest of any mindset, because solving someone's problem builds immediate trust. <span class="ref-tag">Sprout Social YouTube Guide 2026</span></p>
+    </div>
+
+    <div class="data-card">
+      <div class="data-card-header">Lean-Back &mdash; Browse / Passive</div>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 8px"><em>"Entertain me. Inspire me. Show me something interesting."</em></p>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 8px">This is the Home feed and CTV viewer. They haven't searched for anything &mdash; they're browsing. The thumbnail and title carry almost the entire burden of the click decision. Higher tolerance for longer content, but lower tolerance for boredom. They need <strong style="color: var(--text-primary)">pattern interrupts every 60&ndash;90 seconds</strong> (visual changes, tonal shifts, new information).</p>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 0"><strong style="color: var(--text-primary)">Best for:</strong> Documentary-style content, keynote talks, behind-the-scenes series, storytelling. <span class="ref-tag">VlogLikePro Algorithm 2026</span></p>
+    </div>
+
+    <div class="data-card">
+      <div class="data-card-header">Micro-Attention &mdash; Shorts / Swipe</div>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 8px"><em>"I'm killing time. Hook me instantly or I'm swiping."</em></p>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 8px">The Shorts viewer makes a <strong style="color: var(--text-primary)">stay-or-swipe decision in 1&ndash;2 seconds</strong>. There is no grace period. The first frame matters. The first word matters. Shorts that open with "Hey guys, so today I wanted to&hellip;" are dead on arrival.</p>
+      <p style="color: var(--text-secondary); font-size: 14px; margin-bottom: 0"><strong style="color: var(--text-primary)">Critical metric:</strong> Swipe-through rate &mdash; measured within the first 1&ndash;2 seconds of exposure. <span class="ref-tag">Metricool Shorts Algorithm 2026</span></p>
+    </div>
+
+    <h3>The Anatomy of a Click Decision</h3>
+    <p>Viewers make subconscious decisions about clicking within <strong>0.05 seconds</strong> of seeing a thumbnail. This is not rational &mdash; it's a visceral, pattern-matching response. The brain processes, in order:</p>
+
+    <ul class="clean-list">
+      <li><strong>Faces first.</strong> The fusiform face area processes faces faster than any other visual input. Faces with clear, exaggerated emotion increase CTR by up to 62%. But the emotion MUST match the content &mdash; a shocked face on a calm tutorial triggers the clickbait penalty. <span class="ref-tag">YouTube Thumbnail Psychology 2026</span></li>
+      <li><strong>Colour contrast.</strong> High-contrast thumbnails improve CTR by 20&ndash;40%. The brain notices what's different from the surrounding feed. <span class="ref-tag">Thumbnail Psychology Research 2026</span></li>
+      <li><strong>Text (minimal).</strong> 3&ndash;4 words maximum. Adds context the image can't convey alone. If the thumbnail tells the whole story visually, text is optional.</li>
+      <li><strong>Curiosity gap.</strong> The thumbnail creates a question the title answers (or vice versa). The brain experiences an information gap and is compelled to close it. Single most powerful click driver when done authentically.</li>
+    </ul>
+
+    <h3>The First 30 Seconds Decide Everything</h3>
+
+    <div class="stat-callout">
+      <div class="stat-number">55%</div>
+      <div>
+        <div class="stat-context">of viewers drop off within the first minute. Over 33% leave in the first 30 seconds if the intro isn't engaging.</div>
+        <div class="stat-source">Source: SocialRails Audience Retention Benchmarks 2026</div>
+      </div>
+    </div>
+
+    <p>The 0&ndash;30 second architecture that top creators use:</p>
+
+    <ul class="clean-list">
+      <li><strong>0&ndash;5 seconds: The pattern interrupt.</strong> Not an introduction. Lead with the most compelling moment, the result, the surprising claim. "This one change doubled our conversion rate in 48 hours. Here's exactly what we did."</li>
+      <li><strong>5&ndash;15 seconds: The promise.</strong> Be specific. "By minute 8 of this video, you'll have a complete framework you can implement today" beats "In this video, you'll learn 3 techniques."</li>
+      <li><strong>15&ndash;30 seconds: Stakes or momentum.</strong> Either establish why this matters or start delivering value immediately. No logos, channel intros, or "before we begin" preambles.</li>
+    </ul>
+
+    <div class="mv-application">
+      <div class="mv-application-label">&#9670; Mindvalley Application</div>
+      <p><strong>Vishen's natural presentation style is a massive asset here.</strong> He leads with bold claims backed by evidence &mdash; that's exactly the hook architecture the algorithm rewards. But we need to remove any brand intros, Quest promos, or preamble from the first 30 seconds. The Mindvalley logo and Quest mention can come at minute 2, after we've earned the viewer's commitment.</p>
+      <p>For our author content (Jim Kwik, Marisa Peer, etc.), we should extract the single most provocative claim from each recording and lead with that, not with "Today we're joined by..."</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- CONTENT ARCHITECTURE -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="architecture" style="animation-delay: 0.1s">
+    <div class="section-number">Section 03</div>
+    <h2>Content Architecture</h2>
+    <p>The single biggest mistake brands make on YouTube is thinking in campaigns. YouTube rewards consistency, not bursts.</p>
+
+    <h3>The Three Content Pillars</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Pillar</th>
+          <th>Purpose</th>
+          <th>Viewer Mindset</th>
+          <th>Evaluation Window</th>
+          <th>MV Content Fit</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Search-Driven (Evergreen)</strong></td>
+          <td>Compound views over time. Baseline traffic.</td>
+          <td>Lean-Forward</td>
+          <td>90 days (40% of views come after month 1)</td>
+          <td>"How to meditate for beginners", "Best morning routine", "How to improve memory" &mdash; MV Quest topics map directly to high-volume search queries</td>
+        </tr>
+        <tr>
+          <td><strong>Trend-Responsive (Timely)</strong></td>
+          <td>Spike of new audience discovery</td>
+          <td>Lean-Back / Browse</td>
+          <td>7 days (48&ndash;72hr peak window)</td>
+          <td>Vishen on AI developments, biohacking breakthroughs, cultural moments in education/spirituality</td>
+        </tr>
+        <tr>
+          <td><strong>Signature Series (Brand-Building)</strong></td>
+          <td>Build audience habit and loyalty</td>
+          <td>Returning / Lean-Back</td>
+          <td>Rolling 30-day return rate</td>
+          <td>Monthly Vishen show, author interview series, "Mindvalley Experiments" challenge format</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="stat-callout">
+      <div class="stat-number">40%</div>
+      <div>
+        <div class="stat-context">of a video's total lifetime views happen more than a month after publication. Brands that judge performance at the 48-hour mark are making systematically wrong decisions about their evergreen content.</div>
+        <div class="stat-source">Source: vidIQ Channel Analytics 2026; Zapier YouTube Metrics Guide</div>
+      </div>
+    </div>
+
+    <h3>The Shorts-to-Long-Form Funnel</h3>
+    <p>The Shorts and long-form algorithms are now <strong>fully decoupled</strong> (since late 2025). A Shorts subscriber is not automatically a long-form subscriber. They exist in separate recommendation ecosystems.</p>
+
+    <div class="stat-callout">
+      <div class="stat-number">2.3x</div>
+      <div>
+        <div class="stat-context">higher subscriber growth for channels using both Shorts and long-form versus single-format channels.</div>
+        <div class="stat-source">Source: Think with Google &mdash; YouTube Formula 2026</div>
+      </div>
+    </div>
+
+    <p>The optimal approach is <strong>not</strong> clipping long-form content into Shorts. That's lazy repurposing and it shows. The best Shorts are native to the format: designed for vertical, designed for immediate impact, delivering standalone value while teasing long-form.</p>
+
+    <h4>Shorts Performance Mechanics</h4>
+    <ul class="clean-list">
+      <li><strong>Completion rate is king.</strong> 90%+ finish rate = algorithm push. Build for rewatchability.</li>
+      <li><strong>First 1&ndash;2 seconds determine everything.</strong> Open with motion, a bold claim, or a visual surprise. No "Hey guys."</li>
+      <li><strong>Loops work.</strong> If a Short ends in a way that makes the viewer rewatch, completion rate inflates and the algorithm rewards it.</li>
+      <li><strong>RPM is low ($0.01&ndash;$0.15/1K views).</strong> Don't measure Shorts by revenue. Measure by new audience reach and subscriber acquisition. <span class="ref-tag">vidIQ Shorts Monetisation 2026</span></li>
+    </ul>
+
+    <div class="mv-application">
+      <div class="mv-application-label">&#9670; Mindvalley Application</div>
+      <p><strong>Mindvalley has a unique content advantage:</strong> the Quest library is essentially a vault of transformational content from world-class authors. But the Shorts strategy must be native-first, not clip-first. Create dedicated Shorts from the most provocative single insights &mdash; "Jim Kwik's #1 memory hack in 30 seconds" as a self-contained piece, not a choppy clip from a longer talk.</p>
+      <p>The bridging strategy: each Short should have a clear verbal or text CTA connecting to the related long-form video. "The full 20-minute breakdown is on the channel" &mdash; simple, direct, no friction.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- PACKAGING -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="packaging" style="animation-delay: 0.1s">
+    <div class="section-number">Section 04</div>
+    <h2>Packaging: Thumbnails &amp; Titles</h2>
+    <p>This is the most underinvested area for brands on YouTube. Most brand thumbnails are designed as brand assets (clean, on-brand, template-driven) when they should be designed as <strong>click triggers</strong> (emotionally charged, curiosity-driven, context-specific). A brand thumbnail competes against MrBeast and MKBHD in the same feed.</p>
+
+    <div class="stat-callout">
+      <div class="stat-number">9.5%</div>
+      <div>
+        <div class="stat-context">Average suggested CTR benchmark for content with strong topical adjacency in 2026. Your target should be 8&ndash;12% from Home and Suggested surfaces.</div>
+        <div class="stat-source">Source: Humble&Brag YouTube CTR Benchmarks 2026</div>
+      </div>
+    </div>
+
+    <h3>The Quality CTR Shift (2026)</h3>
+    <p>This is the single most important change most people haven't caught up with: YouTube now evaluates <strong>what happens in the 30 seconds after a click</strong>. High CTR + low retention in the first 15&ndash;30 seconds = active demotion. The algorithm reads this as: the packaging overpromised. The era of pure curiosity-bait is over. The winning formula is: <strong>genuine curiosity + honest delivery</strong>.</p>
+
+    <h3>Thumbnail Principles</h3>
+    <ul class="clean-list">
+      <li><strong>One Face, One Object, One Question.</strong> If the thumbnail isn't readable at 10% of its actual size (mobile feed size), delete elements until it is. <span class="ref-tag">MrBeast Thumbnail Analysis &mdash; Touhfa</span></li>
+      <li><strong>Faces with clear, exaggerated emotion increase CTR by up to 62%.</strong> But the emotion must match the content. Shocked face + calm tutorial = clickbait penalty. <span class="ref-tag">Thumbnail Psychology Research 2026</span></li>
+      <li><strong>High-contrast against the feed.</strong> 20&ndash;40% CTR improvement. Context-dependent &mdash; if everyone uses yellow, the muted thumbnail stands out.</li>
+      <li><strong>Text: 3&ndash;4 words maximum.</strong> The text adds context the image can't convey alone. If both thumbnail and title say the same thing, you've wasted half your packaging.</li>
+      <li><strong>Title-thumbnail system.</strong> The title adds information the thumbnail doesn't. They're two halves of one click trigger, not two redundant messages.</li>
+    </ul>
+
+    <div class="mv-application">
+      <div class="mv-application-label">&#9670; Mindvalley Application</div>
+      <p><strong>We need to break from template thumbnails.</strong> Currently, MV thumbnails tend to follow a consistent brand template &mdash; which is great for brand recognition but terrible for CTR. In a feed surrounded by creator content designed to maximise clicks, a consistent template is invisible.</p>
+      <p>Recommendation: Create 3&ndash;5 thumbnail variations per video. Use Vishen's face with genuine emotion matched to the content. Test variations using YouTube's built-in A/B testing. Invest in a dedicated thumbnail designer who understands YouTube &mdash; not a graphic designer applying brand guidelines.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- CONNECTED TV -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="ctv" style="animation-delay: 0.1s">
+    <div class="section-number">Section 05</div>
+    <h2>The Connected TV Opportunity</h2>
+    <p>This is the most underappreciated shift in YouTube's ecosystem. US adults will spend more time watching YouTube than Netflix in 2026.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0;">
+      <div class="data-card" style="text-align: center">
+        <div style="font-family: var(--serif); font-size: 32px; color: var(--yt-red)">1B+</div>
+        <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px">hours watched on TV screens daily</div>
+        <div class="stat-source">StreamTV Insider 2026</div>
+      </div>
+      <div class="data-card" style="text-align: center">
+        <div style="font-family: var(--serif); font-size: 32px; color: var(--yt-red)">95%+</div>
+        <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px">completion rate on CTV vs 30&ndash;40% mobile</div>
+        <div class="stat-source">eMarketer CTV Report 2026</div>
+      </div>
+      <div class="data-card" style="text-align: center">
+        <div style="font-family: var(--serif); font-size: 32px; color: var(--yt-red)">26%</div>
+        <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px">of CTV sessions involve co-viewing (2+ adults)</div>
+        <div class="stat-source">Think with Google 2026</div>
+      </div>
+    </div>
+
+    <h3>What CTV Changes</h3>
+    <ul class="clean-list">
+      <li><strong>Production quality matters more.</strong> Shaky handheld footage that works on a 6-inch phone looks amateur on a 55-inch TV. CTV favours steadier shots, better audio, cinematic framing.</li>
+      <li><strong>Longer content performs better.</strong> The friction of changing what you're watching via remote is higher than swiping on a phone. CTV viewers commit more readily.</li>
+      <li><strong>Co-viewing expands reach.</strong> Your one view may influence 2+ decision-makers. For personal growth content, this means partners/families discovering Mindvalley together.</li>
+      <li><strong>Shorts on CTV are growing.</strong> Views of Shorts on CTV doubled last year. More immersive, less skippable on a big screen. <span class="ref-tag">YouTube Official Blog</span></li>
+    </ul>
+
+    <h3>CTV Advertising Performance</h3>
+    <div class="stat-callout">
+      <div class="stat-number">6:1</div>
+      <div>
+        <div class="stat-context">Return on ad spend achieved by L'Or&eacute;al on YouTube CTV screens. Viewers are 5% more likely to recall the advertised topic and 7% more likely to recall the message unaided vs linear TV.</div>
+        <div class="stat-source">Source: Think with Google &mdash; YouTube CTV Performance Data</div>
+      </div>
+    </div>
+
+    <div class="mv-application">
+      <div class="mv-application-label">&#9670; Mindvalley Application</div>
+      <p><strong>Mindvalley's content is already CTV-native in many ways.</strong> Vishen's keynotes, author talks, and documentary-style content are exactly what CTV viewers seek: longer, high-quality, lean-back viewing. The opportunity is to <strong>intentionally optimise for CTV</strong> &mdash; higher production value on key monthly content, episodic series structure that encourages multi-video sessions, and CTV-specific paid media.</p>
+      <p>The co-viewing data is especially powerful for Mindvalley. Personal growth content watched by couples or families creates a shared transformation context that individual mobile viewing doesn't.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- CREATOR PARTNERSHIPS -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="creators" style="animation-delay: 0.1s">
+    <div class="section-number">Section 06</div>
+    <h2>Creator Partnerships</h2>
+
+    <div class="stat-callout">
+      <div class="stat-number">78%</div>
+      <div>
+        <div class="stat-context">of viewers say YouTube has the most trusted creators for product recommendations &mdash; more than any other platform.</div>
+        <div class="stat-source">Source: Think with Google &mdash; YouTube Trends for Brand Marketing Strategy</div>
+      </div>
+    </div>
+
+    <h3>What Works in 2026</h3>
+    <ul class="clean-list">
+      <li><strong>Multi-video episodic collaborations</strong> over one-off sponsorships. A single integration is forgettable. A 3&ndash;6 video series gives the creator room to integrate authentically and gives the audience repeated exposure.</li>
+      <li><strong>Creator-led content, not brand-directed.</strong> The moment a creator's audience detects brand dictation, trust collapses. Best partnerships: full creative control with brand guardrails, not brand scripts.</li>
+      <li><strong>Negotiate usage rights for paid media.</strong> Creator content repurposed as paid ads consistently outperforms brand-produced creative. It feels native. Budget for this.</li>
+      <li><strong>YouTube's new Creator Partnerships program</strong> (launched 2026) formalises brand-creator relationships with better discovery, analytics, and payment infrastructure. <span class="ref-tag">YouTube Blog &mdash; Creator Partnerships NewFronts 2026</span></li>
+    </ul>
+
+    <div class="stat-callout">
+      <div class="stat-number">86%</div>
+      <div>
+        <div class="stat-context">higher incremental long-term ROAS from YouTube creator partnerships versus paid social campaigns.</div>
+        <div class="stat-source">Source: Think with Google &mdash; YouTube Formula 2026</div>
+      </div>
+    </div>
+
+    <div class="mv-application">
+      <div class="mv-application-label">&#9670; Mindvalley Application</div>
+      <p>Mindvalley has a structural advantage here: <strong>our Quest authors ARE creators.</strong> Jim Kwik, Marisa Peer, Vishen &mdash; these are people with their own audiences who already produce content. The partnership model should be bidirectional: MV amplifies author content on the Mindvalley channel while authors cross-promote on their own channels. This creates a creator partnership at zero incremental creator cost.</p>
+      <p>For external creators: target personal growth, productivity, and wellness creators in the 100K&ndash;500K subscriber range where partnership costs are reasonable and audience engagement is highest.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- MEASUREMENT -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="measurement" style="animation-delay: 0.1s">
+    <div class="section-number">Section 07</div>
+    <h2>Measurement Framework</h2>
+    <p>YouTube has introduced a three-tier audience segmentation &mdash; <strong>new, casual, and regular</strong> viewers &mdash; replacing the old binary of "new vs. returning." This is a much richer signal for understanding channel health.</p>
+
+    <h3>The Metrics That Predict Growth</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Metric</th>
+          <th>What It Tells You</th>
+          <th>Target</th>
+          <th>Source</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Quality CTR</strong></td>
+          <td>Is packaging compelling AND honest?</td>
+          <td>8&ndash;12% from Home/Suggested</td>
+          <td>Humble&Brag 2026</td>
+        </tr>
+        <tr>
+          <td><strong>30-Second Retention</strong></td>
+          <td>Does the hook work?</td>
+          <td>70%+ still watching at 0:30</td>
+          <td>SocialRails 2026</td>
+        </tr>
+        <tr>
+          <td><strong>Avg View Duration</strong></td>
+          <td>Is the content holding attention?</td>
+          <td>50&ndash;60%+ of total video length</td>
+          <td>vidIQ Analytics 2026</td>
+        </tr>
+        <tr>
+          <td><strong>New / Casual / Regular Ratio</strong></td>
+          <td>Are you growing or just serving existing fans?</td>
+          <td>40&ndash;60% new viewers per video</td>
+          <td>YouTube Analytics Update</td>
+        </tr>
+        <tr>
+          <td><strong>Subscriber Conversion</strong></td>
+          <td>Does content drive commitment?</td>
+          <td>0.5&ndash;2% subs gained per view</td>
+          <td>Sprout Social 2026</td>
+        </tr>
+        <tr>
+          <td><strong>Session Watch Time</strong></td>
+          <td>Does your content keep people on YouTube?</td>
+          <td>2+ videos per session</td>
+          <td>YouTube Creator Academy</td>
+        </tr>
+        <tr>
+          <td><strong>7-Day Return Rate</strong></td>
+          <td>Is the channel building loyalty?</td>
+          <td>Trending up month over month</td>
+          <td>YouTube Analytics Audience</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>The Evaluation Timeline</h3>
+    <p>Different content types require different evaluation windows. Judging evergreen search content on a 7-day window is a systematic error.</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Content Type</th>
+          <th>Evaluation Window</th>
+          <th>Why</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Search / Evergreen</strong></td>
+          <td>90 days</td>
+          <td>40% of lifetime views come after month 1. Early performance is misleading.</td>
+        </tr>
+        <tr>
+          <td><strong>Trend-Responsive</strong></td>
+          <td>7 days</td>
+          <td>48&ndash;72hr peak window. If it didn't hit in a week, the trend has passed.</td>
+        </tr>
+        <tr>
+          <td><strong>Shorts</strong></td>
+          <td>48&ndash;72 hours</td>
+          <td>Shorts either pop in the Explore phase or they don't. Fast cycle.</td>
+        </tr>
+        <tr>
+          <td><strong>Signature Series</strong></td>
+          <td>Rolling 30-day</td>
+          <td>Measured by return rate and audience habit formation, not per-video spikes.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="ref-tag">Sources: vidIQ YouTube Channel Analytics 2026; Zapier YouTube Metrics Guide; Improvado Analytics Guide</div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- PAID MEDIA -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="paid" style="animation-delay: 0.1s">
+    <div class="section-number">Section 08</div>
+    <h2>Paid Media Integration</h2>
+    <p>Unlike platforms where organic and paid exist separately, YouTube's algorithm treats paid amplification of organic content as a genuine quality signal when done correctly.</p>
+
+    <h3>Ad Format Strategy</h3>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Format</th>
+          <th>Best For</th>
+          <th>Key Insight</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>6s Bumpers</strong></td>
+          <td>Top-of-funnel awareness</td>
+          <td>Non-skippable. One idea in 6 seconds. Brand in frame from second 1.</td>
+        </tr>
+        <tr>
+          <td><strong>15&ndash;60s Skippable</strong></td>
+          <td>Consideration &amp; storytelling</td>
+          <td>Front-load branding before 5s skip. 40% higher view-through when brand is established early. <span class="ref-tag">Search Engine Journal 2026</span></td>
+        </tr>
+        <tr>
+          <td><strong>Demand Gen</strong></td>
+          <td>Cross-platform reach</td>
+          <td>Combines YouTube, Discover, Gmail. Best for reaching across Google surfaces.</td>
+        </tr>
+        <tr>
+          <td><strong>Shorts Ads</strong></td>
+          <td>Discovery &amp; reach</td>
+          <td>Native to Shorts feed. Must feel like content, not ads. "Made for TV" creative fails here.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>The Amplification Model</h3>
+    <p>The most efficient paid strategy on YouTube is not creating separate ad creative. It's <strong>identifying top-performing organic content</strong> (by Quality CTR and retention) and amplifying it with paid spend. This content is already validated. Paid extends reach to new audience segments the organic algorithm hasn't tested yet.</p>
+    <p>The second most efficient strategy: <strong>boost creator partnership content as paid ads.</strong> Outperforms brand-produced creative because it carries the trust signal of the creator's voice.</p>
+
+    <div class="mv-application">
+      <div class="mv-application-label">&#9670; Mindvalley Application</div>
+      <p>Build a weekly review process: identify the top 2&ndash;3 organic performers each week by Quality CTR + retention. Allocate 20&ndash;30% of YouTube paid budget to amplifying these proven videos. The remaining 70&ndash;80% goes to purpose-built ad creative &mdash; 6s bumpers for Mindvalley Membership awareness, 30s skippable for Quest launches.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- COMMERCE -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="commerce" style="animation-delay: 0.1s">
+    <div class="section-number">Section 09</div>
+    <h2>YouTube as a Commerce Platform</h2>
+
+    <div class="stat-callout">
+      <div class="stat-number">63%</div>
+      <div>
+        <div class="stat-context">of global viewers say they've purchased something discovered on YouTube. AI-powered product tagging now auto-identifies products from voiceovers and visuals.</div>
+        <div class="stat-source">Source: Think with Google &mdash; YouTube Shopping Data 2026; Metricool YouTube Shopping Guide</div>
+      </div>
+    </div>
+
+    <h3>Commerce Features</h3>
+    <ul class="clean-list">
+      <li><strong>YouTube Shopping affiliate program:</strong> Tag products directly in videos (including Shorts). Native to the platform &mdash; no more messy description links.</li>
+      <li><strong>Product shelves:</strong> Display product cards beneath long-form content. Works best with tutorial and review content where purchase intent is highest.</li>
+      <li><strong>Live shopping:</strong> Supports up to 30 tagged products per stream. Early-stage in US, thriving in Asia.</li>
+      <li><strong>Memberships &amp; Super Chat:</strong> Direct revenue and deeper viewer investment for community-building brands.</li>
+    </ul>
+
+    <p>The strategic point: YouTube is becoming a <strong>full-funnel platform</strong>. Awareness (Shorts, browse) &rarr; Consideration (long-form, search) &rarr; Conversion (shopping, affiliate, live) can all happen without the viewer ever leaving.</p>
+
+    <div class="mv-application">
+      <div class="mv-application-label">&#9670; Mindvalley Application</div>
+      <p>Mindvalley's product (Quests, Membership, Mindvalley U) can't be tagged in YouTube Shopping in the traditional product sense. But the commerce layer still applies: <strong>use YouTube's product shelf and card features to link directly to Quest landing pages and Masterclass free trials.</strong> The goal is reducing friction between "this content changed how I think" and "I want the full program."</p>
+      <p>Memberships could be powerful for building a Mindvalley community layer on YouTube itself &mdash; exclusive behind-the-scenes content, early Quest previews, live Q&As with authors.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- ════════════════════════════════════════════ -->
+  <!-- ROADMAP -->
+  <!-- ════════════════════════════════════════════ -->
+  <div class="section" id="roadmap" style="animation-delay: 0.1s">
+    <div class="section-number">Section 10</div>
+    <h2>Implementation Roadmap</h2>
+    <p>Phased approach. Foundation first, growth second, scale third. Resist the temptation to skip to Phase 3.</p>
+
+    <div class="phase-block">
+      <div class="phase-label">Phase 1 &mdash; Months 1&ndash;3</div>
+      <div class="phase-title">Foundation</div>
+      <ul class="phase-items">
+        <li>Audit the competitive landscape: top 10&ndash;15 brand and creator channels in personal growth, mapped across Shorts, long-form, CTV, and community</li>
+        <li>Define 3 content pillars aligned to MV's six content themes: one search-driven (evergreen), one trend-responsive (timely), one signature series (brand-building)</li>
+        <li>Overhaul packaging system: hire/contract a YouTube-native thumbnail designer, establish 3&ndash;5 variation testing per video, implement A/B testing</li>
+        <li>Establish sustainable publishing cadence: minimum 2 long-form + 4&ndash;6 native Shorts per week</li>
+        <li>Restructure first 30 seconds of all new content: hook-first, no brand preamble</li>
+        <li>Set up measurement dashboard tracking Quality CTR, retention curves, new/casual/regular ratios, and 7-day return rate</li>
+      </ul>
+    </div>
+
+    <div class="phase-block">
+      <div class="phase-label">Phase 2 &mdash; Months 4&ndash;8</div>
+      <div class="phase-title">Growth</div>
+      <ul class="phase-items">
+        <li>Launch 2&ndash;3 multi-video creator partnerships with personal growth creators (100K&ndash;500K subs)</li>
+        <li>Activate paid amplification: weekly top organic performers identified and amplified with 20&ndash;30% of budget</li>
+        <li>Produce at least 1 piece of CTV-optimised long-form content per month (high production, episodic)</li>
+        <li>Implement AI-assisted production pipeline: thumbnail A/B testing tools, script optimisation, automated captioning and localisation</li>
+        <li>Build playlist architecture: content clusters that drive session depth and inter-video suggested traffic</li>
+        <li>Launch Mindvalley author content strategy: native YouTube content from Jim Kwik, Marisa Peer, and other key Quest authors</li>
+      </ul>
+    </div>
+
+    <div class="phase-block">
+      <div class="phase-label">Phase 3 &mdash; Months 9&ndash;12+</div>
+      <div class="phase-title">Scale</div>
+      <ul class="phase-items">
+        <li>Activate YouTube Shopping / product shelf linking to Quest landing pages and Membership</li>
+        <li>Expand to 3&ndash;5 languages using AI localisation (Spanish, Portuguese, German, French, Hindi)</li>
+        <li>Launch YouTube Memberships: exclusive behind-the-scenes, early Quest previews, live author Q&As</li>
+        <li>Develop live content strategy: monthly live events with Vishen, quarterly author spotlights</li>
+        <li>Implement 90-day rolling performance evaluation with content type-specific windows</li>
+        <li>Build the full-funnel attribution model: YouTube touchpoints mapped to Quest signups and Membership conversions</li>
+      </ul>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- NEXT STEPS -->
+  <div class="section" style="animation-delay: 0.1s">
+    <div class="section-number">Next</div>
+    <h2>What Comes Next: Content Formats &amp; Series Design</h2>
+    <p>This document establishes the strategic foundation &mdash; the principles, the algorithm mechanics, and the viewer psychology that inform every decision. The next phase is to design the <strong>specific content formats and series</strong> that bring this strategy to life on the Mindvalley and Mindvalley Talks channels.</p>
+
+    <p>That work will map:</p>
+    <ul class="clean-list">
+      <li><strong>Signature series concepts</strong> &mdash; recurring formats with defined hosts, cadences, and viewer promises</li>
+      <li><strong>Search-driven content pillars</strong> &mdash; specific keyword clusters and content blueprints for each of MV's six content themes</li>
+      <li><strong>Shorts native formats</strong> &mdash; standalone micro-content designed for the swipe environment</li>
+      <li><strong>CTV-optimised productions</strong> &mdash; cinematic formats designed for the living room</li>
+      <li><strong>Author content frameworks</strong> &mdash; how to package Quest author expertise for YouTube discovery</li>
+      <li><strong>Publishing calendar architecture</strong> &mdash; the weekly rhythm across both channels</li>
+    </ul>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <p>Mindvalley YouTube Master Strategy &middot; v1.0 &middot; March 2026</p>
+    <p style="margin-top: 4px">Viewer-First &middot; Satisfaction-Driven &middot; Ecosystem Architecture</p>
+  </div>
+
+</div>
+
+<script>
+  // Simple scroll-based nav highlighting
+  document.addEventListener('DOMContentLoaded', () => {
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('.section[id]');
+
+    // Smooth scroll for nav links
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      });
+    });
+
+    // Intersection observer for active state
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinks.forEach(l => {
+            l.classList.toggle('active', l.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+
+    sections.forEach(s => observer.observe(s));
+
+    // Staggered animations on scroll
+    const animObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.animationPlayState = 'running';
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.section').forEach(s => {
+      s.style.animationPlayState = 'paused';
+      animObserver.observe(s);
+    });
+  });
+</script>
+
+</body>
+</html>
